@@ -13,7 +13,7 @@ A Pixel-Flow style puzzle about serving Turkish tea.
 | Genre | Pixel flow / colour matching |
 | Target audience | Adults |
 | Levels | 120 (6 cities × 2 districts × 10) |
-| Languages | Turkish, English |
+| Languages | Turkish, English, French |
 | Tech | HTML5 Canvas 2D, Web Audio API, vanilla JavaScript |
 
 ## How to play
