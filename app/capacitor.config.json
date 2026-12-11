@@ -1,0 +1,19 @@
+{
+  "appId": "com.komog.cayocagi",
+  "appName": "Çay Ocağı",
+  "webDir": "www",
+  "backgroundColor": "#140d0a",
+  "android": {
+    "backgroundColor": "#140d0a"
+  },
+  "plugins": {
+    "SystemBars": {
+      "hidden": true,
+      "style": "DARK"
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DARK"
+    }
+  }
+}
